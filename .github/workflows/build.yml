@@ -51,4 +51,4 @@ jobs:
         with:
           name: Build Output
           path: ${{ steps.build.outputs.build-output }}
-# (no GitHub releases from v3.2.0 on: new versions are uploaded on the site's /admin page)
+# (no GitHub releases from v3.2.0 on: new versions are uploaded on the site's /admin page
